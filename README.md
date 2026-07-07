@@ -9,6 +9,8 @@ A small React application for tracking students, subjects, grades, and pass/fail
 - Supports inline edit modal for student updates
 - Styled with Tailwind CSS
 
+## Live Demo: https://student-grade-tracker-8nti.vercel.app/
+
 ## Project setup
 
 Install dependencies:
